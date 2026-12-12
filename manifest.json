@@ -1,0 +1,22 @@
+{
+  "name": "EliteFade Pro — Barber Loyalty & Booking Suite",
+  "short_name": "EliteFade Pro",
+  "description": "منصة احترافية متكاملة للحلاقين: إدارة الخدمات والأسعار، تسجيل الدخول وإنشاء الحساب، باركود و QR، مسح فوري وتحديث البطاقة، ولوحة تحكم وإدارة شاملة",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06080f",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
